@@ -28,3 +28,5 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
   `CONTRIBUTING.md` adds how an idea becomes an accepted issue and the labels `accepted` and
   `out-of-scope`. New `Security` workflow (secret scan, dependency review) and weekly Dependabot
   updates for GitHub Actions.
+- Dependabot no longer proposes new majors of `@types/node`: the type definitions stay on the
+  minimum Node.js in `engines` (18), so the type check flags APIs that Node.js 18 does not have.
