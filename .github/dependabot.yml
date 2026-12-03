@@ -16,3 +16,7 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    ignore:
+      # @types/node follows the minimum Node.js in package.json "engines" (18), not the newest Node.js.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
